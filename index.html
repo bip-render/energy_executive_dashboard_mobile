@@ -371,10 +371,10 @@ const dMWp=z=>`${arr(z.dm)} ${fmtS(z.dm,1)} MWp; ${fmtS(z.d)}%`;
 /* ====== static data ====== */
 /* mwp = Potenza Nominale Actual, mwpB = Potenza Nominale Budget, prB = PR Bdg/anno [%], yB = Yield Bdg/anno [h] */
 const PLANTS=[
- {id:'arezzo',short:'Arezzo',title:'Impianto Fotovoltaico Arezzo',region:'Toscana',zone:'Centro',mwp:4.3,mwpB:4.3,prB:89.0,yB:1380,note:'Allarmi inverter',bias:-.085},
- {id:'a',short:'Padova',title:'Impianto Fotovoltaico Padova',region:'Veneto',zone:'Nord',mwp:3.2,mwpB:3.2,prB:90.0,yB:1200,note:'–',bias:.02},
- {id:'b',short:'Saline Joniche',title:'Impianto Fotovoltaico Saline Joniche',region:'Calabria',zone:'Sud',mwp:6.1,mwpB:6.5,prB:88.0,yB:1550,note:'Ampliamento: 0,4 MWp non connessi',bias:-.03},
- {id:'c',short:'Foggia',title:'Impianto Fotovoltaico Foggia',region:'Puglia',zone:'Sud',mwp:2.4,mwpB:2.4,prB:91.0,yB:1520,note:'–',bias:.05}
+ {id:'arezzo',short:'Arezzo',title:'Impianto Fotovoltaico Arezzo',region:'Toscana',zone:'Centro',mwp:4.8,mwpB:4.8,prB:89.0,yB:1380,note:'Allarmi inverter',bias:-.085},
+ {id:'a',short:'Padova',title:'Impianto Fotovoltaico Padova',region:'Veneto',zone:'Nord',mwp:4.4,mwpB:4.4,prB:90.0,yB:1200,note:'–',bias:.02},
+ {id:'b',short:'Saline Joniche',title:'Impianto Fotovoltaico Saline Joniche',region:'Calabria',zone:'Sud',mwp:8.9,mwpB:9.3,prB:88.0,yB:1550,note:'Ampliamento: 0,4 MWp non connessi',bias:-.03},
+ {id:'c',short:'Foggia',title:'Impianto Fotovoltaico Foggia',region:'Puglia',zone:'Sud',mwp:3.0,mwpB:3.0,prB:91.0,yB:1520,note:'–',bias:.05}
 ];
 const PBY=Object.fromEntries(PLANTS.map(p=>[p.id,p]));
 const REGIONS=['Veneto','Toscana','Puglia','Calabria'];
